@@ -62,20 +62,32 @@ Here is what a few of them do:
 
 - **Career:** start with a basic robot and win your way through 110 fights and 100 levels. You level up, unlock better parts, and see them on your robot. Play it alone or with friends.
 - **Practice:** learn a robot with no clock. The other robot can stand still or fight back.
-- **Tournament:** beat five rivals, then the boss.
+- **Tournament:** beat five rivals, then the boss. With friends, you play it as one team.
 - **Versus:** fight your friends.
 - **Rumble:** 4 robots, 1 winner.
 - **Teams:** 2 against 2.
 - **Survival:** see how many waves of robots you can beat.
 - **King of the hill:** be alone in the circle to score.
+- **Capture the flag:** 2 against 2. Take their flag to your base.
+- **Robot soccer:** push the ball into the other goal, 2 against 2 or 1 against 1.
+- **Last one standing:** push everyone off the roof.
+- **Boss battle:** everyone against one giant robot.
+- **Hot potato:** touch another robot to pass the bomb before it blows up.
+- **Trap gauntlet:** race through gates, spinning bars and traps.
+
+Every one of these also works online.
+
+![Six of the games](pictures/modes.jpg)
 
 ![The same robot with its first parts and with the best parts](pictures/career.jpg)
 
 ## Make it yours
 
-Paint your robot and add patterns, moving flames or lightning, roof decorations and lights underneath.
+Paint your robot and add patterns, moving flames or lightning, lights underneath and one of 35 roof decorations, from a wizard hat to a burger. You can also fly the flag of one of 48 countries.
 
 ![Four painted robots](pictures/paint.jpg)
+
+![Four robots with flags](pictures/flags.jpg)
 
 ## Play with friends
 
