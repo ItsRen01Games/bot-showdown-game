@@ -21,9 +21,11 @@ Windows may say it doesn't know the game. That happens with new games from small
 1. **Pick a robot.** There are 22, and each one fights in its own way.
 2. **Pick an arena.** There are 23, and many have traps. Stay out of them, or push the other robot in.
 3. **Fight.** Hits take away health. A robot with no health left is knocked out.
-4. **Win.** In most fights, the last robot running wins. If the 90 seconds run out first, the robot that fought better wins.
+4. **Win.** In most fights, the last robot running wins. If the 3 minutes run out first, the robot that fought better wins.
 
 ![Four of the arenas](pictures/arenas.jpg)
+
+Weapons get damaged too. Once in a while a badly damaged robot's weapon breaks completely, and that robot has to give up.
 
 Lost a tire? Your robot gets slower and pulls to one side. Press R to come back with new tires, but it costs you some health.
 
@@ -58,7 +60,8 @@ Here is what a few of them do:
 
 ## Ways to play
 
-- **Career:** start with a basic robot and win your way through 60 fights. You level up, unlock better parts, and see them on your robot. Play it alone or with friends.
+- **Career:** start with a basic robot and win your way through 110 fights and 100 levels. You level up, unlock better parts, and see them on your robot. Play it alone or with friends.
+- **Practice:** learn a robot with no clock. The other robot can stand still or fight back.
 - **Tournament:** beat five rivals, then the boss.
 - **Versus:** fight your friends.
 - **Rumble:** 4 robots, 1 winner.
