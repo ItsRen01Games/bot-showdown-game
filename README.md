@@ -19,13 +19,15 @@ Windows may say it doesn't know the game. That happens with new games from small
 ## How a fight works
 
 1. **Pick a robot.** There are 22, and each one fights in its own way.
-2. **Pick an arena.** There are 23, and many have traps. Stay out of them, or push the other robot in.
+2. **Pick an arena.** There are 29, and many have traps. Stay out of them, or push the other robot in.
 3. **Fight.** Hits take away health. A robot with no health left is knocked out.
 4. **Win.** In most fights, the last robot running wins. If the 3 minutes run out first, the robot that fought better wins.
 
 ![Four of the arenas](pictures/arenas.jpg)
 
 Weapons get damaged too. Once in a while a badly damaged robot's weapon breaks completely, and that robot has to give up.
+
+Hits leave dents in the metal, so you can see who took a beating.
 
 Lost a tire? Your robot gets slower and pulls to one side. Press R to come back with new tires, but it costs you some health.
 
@@ -41,6 +43,10 @@ Lost a tire? Your robot gets slower and pulls to one side. Press R to come back 
 | Pause | Esc | Start |
 
 With two players on one keyboard, player 1 uses W A S D and Space, and player 2 uses the arrow keys and Enter. Players 3 and 4 need gamepads.
+
+Press C to change the camera. One of them puts you on the driver's platform with the remote control in your hands.
+
+![The view with the remote control in your hands](pictures/remote.jpg)
 
 ## The robots
 
@@ -83,7 +89,9 @@ Every one of these also works online.
 
 ## Make it yours
 
-Paint your robot and add patterns, moving flames or lightning, lights underneath and one of 35 roof decorations, from a wizard hat to a burger. You can also fly the flag of one of 48 countries.
+Your robot sits on a turntable in a workshop while the crew works on it. Paint your robot and add patterns, moving flames or lightning, lights underneath and one of 48 roof decorations, from a wizard hat to a burger. You can also fly the flag of one of 48 countries.
+
+![The workshop](pictures/workshop.jpg)
 
 ![Four painted robots](pictures/paint.jpg)
 
@@ -106,7 +114,7 @@ Everyone needs the same version of the game.
 
 ## What you need
 
-For Windows 10 and 11, 64-bit. The download is about 410 MB. You need a graphics card made for games.
+For Windows 10 and 11, 64-bit. The download is about 470 MB. You need a graphics card made for games.
 
 If the game is slow, open **Settings** and pick a lower quality.
 
